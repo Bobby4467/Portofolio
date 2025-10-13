@@ -8,7 +8,7 @@ const Skills = () => {
     },
     {
       title: 'Backend',
-      items: ['Node.js', 'Express.js', 'Python', 'Java'],
+      items: ['Node.js', 'Express.js', 'Python.', 'Java'],
     },
     {
       title: 'Database',
